@@ -251,6 +251,9 @@
 			<Catalog>ВидыНоменклатуры</Catalog>
 			<Catalog>Сотрудники</Catalog>
 			<Document>Документ1</Document>
+			<Enum>СтавкиНДС</Enum>
+			<Enum>ВидыКонтрагентов</Enum>
+			<Enum>ВариантыВыбораПола</Enum>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
