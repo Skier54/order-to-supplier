@@ -5,7 +5,13 @@
 		<Metadata name="Catalog.Валюты.Predefined" id="9ab1d067-a5fc-4407-9ba2-8b02884a282e.1c" configVersion="ee86bc2c0b0cd5479d46cb5b7439f62100000000"/>
 		<Metadata name="Catalog.ВидыНоменклатуры" id="001a9c84-9d7a-418c-92bc-f4c1502e55a1" configVersion="eeffccc44d9dff4ea4a2a830107c017900000000"/>
 		<Metadata name="Catalog.ВидыНоменклатуры.Predefined" id="001a9c84-9d7a-418c-92bc-f4c1502e55a1.1c" configVersion="43545fc96023b547987f1403fab9e05000000000"/>
-		<Metadata name="Catalog.Контрагенты" id="69798b9d-fb41-4267-8b78-759adb088096" configVersion="5474e84e186d5e4e995b3cee69c09e8100000000">
+		<Metadata name="Catalog.ДетиСотрудников" id="f3ea8b1a-fe9a-4fd5-8e5b-6d87c4c3897c" configVersion="7234f161c41ca5419e3033803539742a00000000"/>
+		<Metadata name="Catalog.ДоговорыКонтрогентов" id="4ecd2c6e-f053-4f1d-af3d-7450605500ec" configVersion="f11cadc7906ac540b8abb39c3a67308a00000000">
+			<Metadata name="Catalog.ДоговорыКонтрогентов.Attribute.ДатаДоговора" id="8e29f529-e90c-44ec-a6ac-94684fe911a5"/>
+			<Metadata name="Catalog.ДоговорыКонтрогентов.Attribute.НомерДоговора" id="92f0978f-d8af-4891-8cf3-b0e16f066111"/>
+			<Metadata name="Catalog.ДоговорыКонтрогентов.Attribute.ВидДоговора" id="ca9fb74e-f966-4aab-bde6-b3d72d081ba8"/>
+		</Metadata>
+		<Metadata name="Catalog.Контрагенты" id="69798b9d-fb41-4267-8b78-759adb088096" configVersion="29d91322f18d174098ed64bf09591f8e00000000">
 			<Metadata name="Catalog.Контрагенты.Attribute.Адрес" id="44130d42-03b8-48d7-b4ea-3e3001ca7cca"/>
 			<Metadata name="Catalog.Контрагенты.Attribute.ИНН" id="60a7bc97-e44c-415c-abcc-d4c3ca6499ed"/>
 			<Metadata name="Catalog.Контрагенты.Attribute.Реорганизован" id="69680314-336e-4c82-9e82-06efc8dc8cb2"/>
@@ -13,24 +19,32 @@
 			<Metadata name="Catalog.Контрагенты.Attribute.Комментарий" id="d3140c11-3c8c-4f7d-a614-6a03b519c718"/>
 		</Metadata>
 		<Metadata name="Catalog.Контрагенты.Predefined" id="69798b9d-fb41-4267-8b78-759adb088096.1c" configVersion="d570f70acaf8134c8c17c8bff8fcf35900000000"/>
-		<Metadata name="Catalog.Номенклатура" id="6a9f6bae-8946-4ba8-8986-f555abd4d8a1" configVersion="7a8a473123d0ef4598862caf84d9bdf800000000">
+		<Metadata name="Catalog.Номенклатура" id="6a9f6bae-8946-4ba8-8986-f555abd4d8a1" configVersion="0a18cdb8e6780747a46b892212448c4100000000">
 			<Metadata name="Catalog.Номенклатура.Attribute.Артикул" id="3fda81c0-3a47-4e88-8a9c-becb701b21c4"/>
+			<Metadata name="Catalog.Номенклатура.TabularSection.ШтрихКоды" id="9621c65b-ea77-474b-9981-a81f6b1e2c94"/>
+			<Metadata name="Catalog.Номенклатура.TabularSection.ШтрихКоды.Attribute.ТипШК" id="98e80c7c-9a31-4af8-b6d7-1bbd38479a9f"/>
 			<Metadata name="Catalog.Номенклатура.Attribute.СтавкаНДС" id="c0b59226-e1eb-4d68-b12b-2a8730a90117"/>
 			<Metadata name="Catalog.Номенклатура.Attribute.ВидНоменклатуры" id="cb3ca7a8-9135-4104-8c35-598cfdf92811"/>
+			<Metadata name="Catalog.Номенклатура.TabularSection.ШтрихКоды.Attribute.ШтрихКод" id="cb53c09e-574b-4582-a7b5-b07b92ccacfd"/>
 		</Metadata>
 		<Metadata name="Catalog.Номенклатура.Predefined" id="6a9f6bae-8946-4ba8-8986-f555abd4d8a1.1c" configVersion="ed7626addd26be458bdc1150475572b900000000"/>
-		<Metadata name="Catalog.Сотрудники" id="24f43f10-f06b-4ad7-8309-b2000343ecdb" configVersion="bcaddd2b17fe3d48a7cf5aec5244e52400000000">
+		<Metadata name="Catalog.Подразделения" id="ee633e45-e57a-418d-b663-af52e5f79fe9" configVersion="7b725c348cae344ebf2dc9ee4e205de400000000"/>
+		<Metadata name="Catalog.Сотрудники" id="24f43f10-f06b-4ad7-8309-b2000343ecdb" configVersion="2d07a21ee3fa6f4cb01789cfc84cc03800000000">
 			<Metadata name="Catalog.Сотрудники.Attribute.Пол" id="0a896d1d-2c36-4264-82d8-3fb6793858ce"/>
 			<Metadata name="Catalog.Сотрудники.Attribute.ДатаРождения" id="615777a5-c63f-4658-85cc-eb633062e05a"/>
 			<Metadata name="Catalog.Сотрудники.Attribute.ДатаНачалаРабочегоДня" id="f9fd55eb-e7b6-4202-8304-04bc3fd4657f"/>
 		</Metadata>
-		<Metadata name="Configuration.Конфигурация" id="cef9b7bd-8111-49de-a35f-959d9244fc2c" configVersion="49077fe30474ef448919fa66d8e461c800000000"/>
+		<Metadata name="Configuration.Конфигурация" id="cef9b7bd-8111-49de-a35f-959d9244fc2c" configVersion="fb442a0815d419489c485edcb422dd8600000000"/>
 		<Metadata name="Document.Документ1" id="d861794f-2dd9-41e8-ace4-8c67279c1495" configVersion="b76dd9bfd78869448b55f0a7a68a803d00000000">
 			<Metadata name="Document.Документ1.Attribute.Номенклатура" id="9bec0620-e7e7-4272-abfe-953c163b9813"/>
 		</Metadata>
 		<Metadata name="Enum.ВариантыВыбораПола" id="a2ce21ce-eab6-498a-bdd8-0113de5cd7e1" configVersion="44dbb44d5dc28c40afcca1e1cbd4ccf400000000">
 			<Metadata name="Enum.ВариантыВыбораПола.EnumValue.Женский" id="0323766c-7fe5-48c3-876f-8711279d95e1"/>
 			<Metadata name="Enum.ВариантыВыбораПола.EnumValue.Мужской" id="cbd839f6-8b4c-41b0-ab00-49d92e483b8d"/>
+		</Metadata>
+		<Metadata name="Enum.ВидДоговора" id="a5d9a443-e6c2-403f-88bf-6ae1186f4425" configVersion="30f7c7638f92da4e90ebd11abbb854e600000000">
+			<Metadata name="Enum.ВидДоговора.EnumValue.СПокупателем" id="2464cbdc-c69c-465b-9acd-dd43a31271a0"/>
+			<Metadata name="Enum.ВидДоговора.EnumValue.СПоставщиком" id="8024850f-28b4-48cc-9dbf-9358608b5679"/>
 		</Metadata>
 		<Metadata name="Enum.ВидыКонтрагентов" id="b234dbf7-926f-41c5-977f-6eda0ffc7754" configVersion="a8e250e29cdfed428741df040102edb700000000">
 			<Metadata name="Enum.ВидыКонтрагентов.EnumValue.ФизЛицо" id="41519df8-0381-4ef7-9e73-39affaf6e786"/>
@@ -45,6 +59,10 @@
 			<Metadata name="Enum.СтавкиНДС.EnumValue.НДС22_122" id="9cb81193-ae6b-4bd6-877e-b8655d2eb100"/>
 			<Metadata name="Enum.СтавкиНДС.EnumValue.НДС22" id="9dc406be-7bb0-4abd-9d19-2a8379cd2d60"/>
 			<Metadata name="Enum.СтавкиНДС.EnumValue.НДС10" id="9f965740-42b2-4198-b60d-73fd9d3e43d8"/>
+		</Metadata>
+		<Metadata name="Enum.ТипыШтрихкодов" id="8663dc29-085b-43ca-85ed-ce8a57201eff" configVersion="32b45dd5553ee449a7b2500d2c659e6400000000">
+			<Metadata name="Enum.ТипыШтрихкодов.EnumValue.Прочие" id="bc6b644a-38eb-433a-b6f3-70c185608a95"/>
+			<Metadata name="Enum.ТипыШтрихкодов.EnumValue.EAN13" id="ec9e3b8b-92ad-4deb-9204-18c51f5fcabd"/>
 		</Metadata>
 		<Metadata name="Language.Русский" id="9d78526e-aaec-4d67-b7a9-dbcf25f8ba67" configVersion="3d02f433831c674bb835ac1e58ad21e000000000"/>
 	</ConfigVersions>

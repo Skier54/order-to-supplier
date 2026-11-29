@@ -250,10 +250,15 @@
 			<Catalog>Валюты</Catalog>
 			<Catalog>ВидыНоменклатуры</Catalog>
 			<Catalog>Сотрудники</Catalog>
+			<Catalog>ДетиСотрудников</Catalog>
+			<Catalog>Подразделения</Catalog>
+			<Catalog>ДоговорыКонтрогентов</Catalog>
 			<Document>Документ1</Document>
 			<Enum>СтавкиНДС</Enum>
 			<Enum>ВидыКонтрагентов</Enum>
 			<Enum>ВариантыВыбораПола</Enum>
+			<Enum>ТипыШтрихкодов</Enum>
+			<Enum>ВидДоговора</Enum>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
