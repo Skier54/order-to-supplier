@@ -32,8 +32,13 @@
 			</xr:ContainedObject>
 		</InternalInfo>
 		<Properties>
-			<Name>Конфигурация</Name>
-			<Synonym/>
+			<Name>АвтоматизайияПредприятия</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Автоматизайия предприятия</v8:content>
+				</v8:item>
+			</Synonym>
 			<Comment/>
 			<NamePrefix/>
 			<ConfigurationExtensionCompatibilityMode>Version8_3_27</ConfigurationExtensionCompatibilityMode>
@@ -245,6 +250,10 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Subsystem>Закупки</Subsystem>
+			<Subsystem>Продажи</Subsystem>
+			<Subsystem>Казначейство</Subsystem>
+			<Subsystem>НСИ</Subsystem>
 			<Catalog>Номенклатура</Catalog>
 			<Catalog>Контрагенты</Catalog>
 			<Catalog>Валюты</Catalog>
@@ -253,7 +262,19 @@
 			<Catalog>ДетиСотрудников</Catalog>
 			<Catalog>Подразделения</Catalog>
 			<Catalog>ДоговорыКонтрогентов</Catalog>
-			<Document>Документ1</Document>
+			<Catalog>Банки</Catalog>
+			<Catalog>БанковскиеСчета</Catalog>
+			<Catalog>Склады</Catalog>
+			<Catalog>ВидыЦен</Catalog>
+			<Document>ПоступлениеТовара</Document>
+			<Document>РеализацияТовара</Document>
+			<Document>ЗаказПокупателя</Document>
+			<Document>ЗаказПоставщику</Document>
+			<Document>УстановкаЦен</Document>
+			<Document>Чек</Document>
+			<DocumentNumerator>ЗаказыКлиентовИРеализации</DocumentNumerator>
+			<DocumentJournal>ВсеРеализацииИЗаказы</DocumentJournal>
+			<DocumentJournal>ВсеПоступленияИЗаказы</DocumentJournal>
 			<Enum>СтавкиНДС</Enum>
 			<Enum>ВидыКонтрагентов</Enum>
 			<Enum>ВариантыВыбораПола</Enum>
