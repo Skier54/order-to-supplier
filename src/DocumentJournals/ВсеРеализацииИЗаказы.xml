@@ -30,6 +30,7 @@
 			<RegisteredDocuments>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.РеализацияТовара</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ЗаказПокупателя</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.Чек</xr:Item>
 			</RegisteredDocuments>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<ListPresentation/>

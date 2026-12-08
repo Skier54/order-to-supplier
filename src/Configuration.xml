@@ -266,12 +266,17 @@
 			<Catalog>БанковскиеСчета</Catalog>
 			<Catalog>Склады</Catalog>
 			<Catalog>ВидыЦен</Catalog>
+			<Catalog>КассаОрганизации</Catalog>
 			<Document>ПоступлениеТовара</Document>
 			<Document>РеализацияТовара</Document>
 			<Document>ЗаказПокупателя</Document>
 			<Document>ЗаказПоставщику</Document>
 			<Document>УстановкаЦен</Document>
 			<Document>Чек</Document>
+			<Document>ПоступлениеНаРасчетныйСчет</Document>
+			<Document>ПриходныйКассовыйОрдер</Document>
+			<Document>РасходныйКассовыйОрдер</Document>
+			<Document>СписаниеСРасчетногоСчета</Document>
 			<DocumentNumerator>ЗаказыКлиентовИРеализации</DocumentNumerator>
 			<DocumentJournal>ВсеРеализацииИЗаказы</DocumentJournal>
 			<DocumentJournal>ВсеПоступленияИЗаказы</DocumentJournal>
@@ -280,6 +285,8 @@
 			<Enum>ВариантыВыбораПола</Enum>
 			<Enum>ТипыШтрихкодов</Enum>
 			<Enum>ВидДоговора</Enum>
+			<AccumulationRegister>ТоварыНаСкладах</AccumulationRegister>
+			<AccumulationRegister>Продажи</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

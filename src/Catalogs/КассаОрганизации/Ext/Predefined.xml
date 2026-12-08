@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="e4f9dbf9-001f-4ada-b556-fa0a481d1d32">
+		<Name>ДополнительнаяКасса</Name>
+		<Code>000000002</Code>
+		<Description>Дополнительная касса</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="c7608136-53df-4622-b53f-99846f4cfa7f">
+		<Name>ОсновнаяКасса</Name>
+		<Code>000000001</Code>
+		<Description>Основная касса</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

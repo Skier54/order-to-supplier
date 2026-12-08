@@ -23,6 +23,7 @@
 		<ChildObjects>
 			<Subsystem>Справочники</Subsystem>
 			<Subsystem>Перечисления</Subsystem>
+			<Subsystem>Документы</Subsystem>
 		</ChildObjects>
 	</Subsystem>
 </MetaDataObject>
