@@ -267,6 +267,7 @@
 			<Catalog>Склады</Catalog>
 			<Catalog>ВидыЦен</Catalog>
 			<Catalog>КассаОрганизации</Catalog>
+			<Catalog>Должности</Catalog>
 			<Document>ПоступлениеТовара</Document>
 			<Document>РеализацияТовара</Document>
 			<Document>ЗаказПокупателя</Document>
@@ -285,6 +286,9 @@
 			<Enum>ВариантыВыбораПола</Enum>
 			<Enum>ТипыШтрихкодов</Enum>
 			<Enum>ВидДоговора</Enum>
+			<InformationRegister>Штрихкоды</InformationRegister>
+			<InformationRegister>УчетнаяПолитика</InformationRegister>
+			<InformationRegister>СведенияОСотрудниках</InformationRegister>
 			<AccumulationRegister>ТоварыНаСкладах</AccumulationRegister>
 			<AccumulationRegister>Продажи</AccumulationRegister>
 		</ChildObjects>

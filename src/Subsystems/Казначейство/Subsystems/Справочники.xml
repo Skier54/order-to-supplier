@@ -25,7 +25,6 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Банки</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.БанковскиеСчета</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.КассаОрганизации</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">269b7a5c-91c3-48c0-baa3-f5a40b039aad</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

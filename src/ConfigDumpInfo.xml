@@ -33,6 +33,8 @@
 			<Metadata name="Catalog.ДоговорыКонтрогентов.Attribute.НомерДоговора" id="92f0978f-d8af-4891-8cf3-b0e16f066111"/>
 			<Metadata name="Catalog.ДоговорыКонтрогентов.Attribute.ВидДоговора" id="ca9fb74e-f966-4aab-bde6-b3d72d081ba8"/>
 		</Metadata>
+		<Metadata name="Catalog.Должности" id="e5c60671-0246-440c-a719-84ed4fe1c25f" configVersion="e703734e6100c3469457352f531adc3100000000"/>
+		<Metadata name="Catalog.Должности.Predefined" id="e5c60671-0246-440c-a719-84ed4fe1c25f.1c" configVersion="a2e27d87789f6c498a78a8958e1676eb00000000"/>
 		<Metadata name="Catalog.КассаОрганизации" id="015f1a32-b48a-4620-ac86-1a9fa547f2a5" configVersion="597d652ec6d9404998c0bc6a1fe667f100000000"/>
 		<Metadata name="Catalog.КассаОрганизации.Predefined" id="015f1a32-b48a-4620-ac86-1a9fa547f2a5.1c" configVersion="d47fe661741e6841ae8627a437b7a4ae00000000"/>
 		<Metadata name="Catalog.Контрагенты" id="69798b9d-fb41-4267-8b78-759adb088096" configVersion="29d91322f18d174098ed64bf09591f8e00000000">
@@ -60,7 +62,7 @@
 			<Metadata name="Catalog.Сотрудники.Attribute.ДатаРождения" id="615777a5-c63f-4658-85cc-eb633062e05a"/>
 			<Metadata name="Catalog.Сотрудники.Attribute.ДатаНачалаРабочегоДня" id="f9fd55eb-e7b6-4202-8304-04bc3fd4657f"/>
 		</Metadata>
-		<Metadata name="Configuration.АвтоматизайияПредприятия" id="cef9b7bd-8111-49de-a35f-959d9244fc2c" configVersion="e1899b1ac7df5240b7024d562be575b700000000"/>
+		<Metadata name="Configuration.АвтоматизайияПредприятия" id="cef9b7bd-8111-49de-a35f-959d9244fc2c" configVersion="774f1e701c0d3543a94792506b5082ae00000000"/>
 		<Metadata name="Configuration.АвтоматизайияПредприятия.ClientApplicationInterface" id="2231f96d-67d8-45c9-9c7a-2d68ed32c41f.b" configVersion="bfc6421b553d63498f7595c74efc33df00000000"/>
 		<Metadata name="Document.ЗаказПокупателя" id="85210459-edfa-4f54-97c7-91b17f670e1f" configVersion="9219ea9a3a80c845b5540d3b426f13ce00000000">
 			<Metadata name="Document.ЗаказПокупателя.Attribute.ОбщаяСумма" id="1da1bf0d-69be-4182-95c1-63eb7c6773bd"/>
@@ -200,6 +202,18 @@
 			<Metadata name="Enum.ТипыШтрихкодов.EnumValue.Прочие" id="bc6b644a-38eb-433a-b6f3-70c185608a95"/>
 			<Metadata name="Enum.ТипыШтрихкодов.EnumValue.EAN13" id="ec9e3b8b-92ad-4deb-9204-18c51f5fcabd"/>
 		</Metadata>
+		<Metadata name="InformationRegister.СведенияОСотрудниках" id="25ff75a8-d2ba-4656-b448-c87628eabc8b" configVersion="4b30a896721c6f4f83a7f62f22ba673700000000">
+			<Metadata name="InformationRegister.СведенияОСотрудниках.Dimension.Подразделение" id="5693e43b-0b0e-47fa-8386-30032a9e9ddd"/>
+			<Metadata name="InformationRegister.СведенияОСотрудниках.Dimension.Сотрудник" id="72056a27-4d0b-495f-94c2-593c35d860de"/>
+			<Metadata name="InformationRegister.СведенияОСотрудниках.Resource.Должность" id="f5ca795a-f0dc-48ab-8f88-126b62597e7d"/>
+		</Metadata>
+		<Metadata name="InformationRegister.УчетнаяПолитика" id="5acda9a8-7c50-4bd6-8354-e02b32e79e20" configVersion="56a88509fd314c4fb8da3339389b8e2d00000000">
+			<Metadata name="InformationRegister.УчетнаяПолитика.Resource.ЗначениеУчетнойПолитике" id="58aa8fa7-86bb-4c24-8f69-2def4d27fc70"/>
+		</Metadata>
+		<Metadata name="InformationRegister.Штрихкоды" id="074edb3e-848f-45cd-8a7a-a988b1d99a2e" configVersion="0576adefeaf1264aad92d395bb90261f00000000">
+			<Metadata name="InformationRegister.Штрихкоды.Dimension.Номенклатура" id="51f2401f-a04e-4750-a70a-cef2aca7d3d7"/>
+			<Metadata name="InformationRegister.Штрихкоды.Resource.Штрихкод" id="70f5269c-4579-407f-bfa8-655d0c04b68b"/>
+		</Metadata>
 		<Metadata name="Language.Русский" id="9d78526e-aaec-4d67-b7a9-dbcf25f8ba67" configVersion="3d02f433831c674bb835ac1e58ad21e000000000"/>
 		<Metadata name="Subsystem.Закупки" id="420f89e3-ddb5-4f9d-aa3e-fbf32cbb04aa" configVersion="07be2a38c65a1540bdb2c0858d30630f00000000"/>
 		<Metadata name="Subsystem.Закупки.Subsystem.Документы" id="8cdd48f8-3e73-40f8-b05f-9ab227226984" configVersion="a76e323f8b69514d88f55b76896dd8a600000000"/>
@@ -207,11 +221,11 @@
 		<Metadata name="Subsystem.Казначейство" id="493d1e2a-4249-445d-99df-69e8f847a54e" configVersion="035f522b5927d442b778e096919f23eb00000000"/>
 		<Metadata name="Subsystem.Казначейство.Subsystem.Документы" id="bbb5003a-1ef9-4dd2-b011-79961b1b277d" configVersion="98c6b61d32819c45bf5a29390f22854d00000000"/>
 		<Metadata name="Subsystem.Казначейство.Subsystem.Перечисления" id="3992f307-609b-452f-adc6-cab871a34cf9" configVersion="c094d2ac47f681449301524a8b4f929b00000000"/>
-		<Metadata name="Subsystem.Казначейство.Subsystem.Справочники" id="34839027-9327-4cb3-892f-d9a76dd2276f" configVersion="0e660a6c26b4554f9cbfeec2be18b62300000000"/>
+		<Metadata name="Subsystem.Казначейство.Subsystem.Справочники" id="34839027-9327-4cb3-892f-d9a76dd2276f" configVersion="387ab0c1fc7363438d86f89e50f58d9a00000000"/>
 		<Metadata name="Subsystem.НСИ" id="808e0a16-2ab1-48f2-8b74-a0af4e1e419d" configVersion="932b4f82fd08514f94a4b2134b151be400000000"/>
 		<Metadata name="Subsystem.НСИ.Subsystem.Перечисления" id="aaf416e3-5c64-42b7-ad7d-c69330428219" configVersion="52e9d10466950d449c50b4f3cf9ae3b300000000"/>
-		<Metadata name="Subsystem.НСИ.Subsystem.Сведения" id="675aabc0-2358-4cda-bd75-403392ee0f06" configVersion="c3ad0a55f3c7c444b8c57b534f96756e00000000"/>
-		<Metadata name="Subsystem.НСИ.Subsystem.Справочники" id="66f80a81-87c8-4c5d-a883-f3076d0917c8" configVersion="0f235113aca81147b66748513b85728a00000000"/>
+		<Metadata name="Subsystem.НСИ.Subsystem.Сведения" id="675aabc0-2358-4cda-bd75-403392ee0f06" configVersion="83b7b8fd56e7a24aa0c4cb8677debd3600000000"/>
+		<Metadata name="Subsystem.НСИ.Subsystem.Справочники" id="66f80a81-87c8-4c5d-a883-f3076d0917c8" configVersion="afa759ea5bf84d4e806e1567b9800ed800000000"/>
 		<Metadata name="Subsystem.Продажи" id="ccfee1fa-5aa4-4311-bdc2-eae6649d614e" configVersion="f677590e8cdb0844a0697fb1cb15d52700000000"/>
 		<Metadata name="Subsystem.Продажи.Subsystem.Документы" id="afa5637e-98b6-4f9f-8e83-21dc0ff59184" configVersion="5565ea72e38f4c41aca38970e26f3bab00000000"/>
 		<Metadata name="Subsystem.Продажи.Subsystem.Справочники" id="d9dba43d-8730-4e88-a9b4-ec232e906297" configVersion="e8f0996986ab0441bb5d534b8257e2a400000000"/>
