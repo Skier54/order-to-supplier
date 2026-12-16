@@ -24,6 +24,7 @@
 			<Subsystem>Справочники</Subsystem>
 			<Subsystem>Перечисления</Subsystem>
 			<Subsystem>Документы</Subsystem>
+			<Subsystem>Сведения</Subsystem>
 		</ChildObjects>
 	</Subsystem>
 </MetaDataObject>

@@ -278,6 +278,9 @@
 			<Document>ПриходныйКассовыйОрдер</Document>
 			<Document>РасходныйКассовыйОрдер</Document>
 			<Document>СписаниеСРасчетногоСчета</Document>
+			<Document>ПеремещениеТоваров</Document>
+			<Document>ПриказОПремировании</Document>
+			<Document>ВозвратыОтПокупателей</Document>
 			<DocumentNumerator>ЗаказыКлиентовИРеализации</DocumentNumerator>
 			<DocumentJournal>ВсеРеализацииИЗаказы</DocumentJournal>
 			<DocumentJournal>ВсеПоступленияИЗаказы</DocumentJournal>
@@ -289,8 +292,12 @@
 			<InformationRegister>Штрихкоды</InformationRegister>
 			<InformationRegister>УчетнаяПолитика</InformationRegister>
 			<InformationRegister>СведенияОСотрудниках</InformationRegister>
+			<InformationRegister>ЦеныНоменклатуры</InformationRegister>
+			<InformationRegister>СведенияОПремиальныхСтавках</InformationRegister>
 			<AccumulationRegister>ТоварыНаСкладах</AccumulationRegister>
 			<AccumulationRegister>Продажи</AccumulationRegister>
+			<AccumulationRegister>Закупки</AccumulationRegister>
+			<AccumulationRegister>Возвраты</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
