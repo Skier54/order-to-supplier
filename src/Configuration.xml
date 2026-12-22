@@ -254,6 +254,8 @@
 			<Subsystem>Продажи</Subsystem>
 			<Subsystem>Казначейство</Subsystem>
 			<Subsystem>НСИ</Subsystem>
+			<Subsystem>Финансы</Subsystem>
+			<Subsystem>СкладскойУчет</Subsystem>
 			<Catalog>Номенклатура</Catalog>
 			<Catalog>Контрагенты</Catalog>
 			<Catalog>Валюты</Catalog>
@@ -289,6 +291,10 @@
 			<Enum>ВариантыВыбораПола</Enum>
 			<Enum>ТипыШтрихкодов</Enum>
 			<Enum>ВидДоговора</Enum>
+			<Report>ОСВ</Report>
+			<Report>ОСВ1</Report>
+			<Report>ТоварыНаСкладах</Report>
+			<Report>Продажи</Report>
 			<InformationRegister>Штрихкоды</InformationRegister>
 			<InformationRegister>УчетнаяПолитика</InformationRegister>
 			<InformationRegister>СведенияОСотрудниках</InformationRegister>
@@ -298,6 +304,9 @@
 			<AccumulationRegister>Продажи</AccumulationRegister>
 			<AccumulationRegister>Закупки</AccumulationRegister>
 			<AccumulationRegister>Возвраты</AccumulationRegister>
+			<ChartOfCharacteristicTypes>ВидыСубконтоХозрасчетные</ChartOfCharacteristicTypes>
+			<ChartOfAccounts>Хозрасчетный</ChartOfAccounts>
+			<AccountingRegister>Хозрасчетный</AccountingRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

@@ -23,6 +23,7 @@
 		<ChildObjects>
 			<Subsystem>Справочники</Subsystem>
 			<Subsystem>Документы</Subsystem>
+			<Subsystem>Отчеты</Subsystem>
 		</ChildObjects>
 	</Subsystem>
 </MetaDataObject>
