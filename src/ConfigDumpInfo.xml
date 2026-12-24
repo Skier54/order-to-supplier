@@ -286,11 +286,11 @@
 		<Metadata name="Report.ОСВ1.Template.ОсновнаяСхемаКомпоновкиДанных" id="cdcb7e71-51aa-4727-86c3-8dc378927e9c" configVersion="5aea9369bcda9f40afd065ecba3fbfdb00000000"/>
 		<Metadata name="Report.ОСВ1.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="cdcb7e71-51aa-4727-86c3-8dc378927e9c.0" configVersion="60c465fb40cce24d90a00e5349854fb400000000"/>
 		<Metadata name="Report.Продажи" id="de6eee16-66fc-43af-aaf7-e8e2e53c33b2" configVersion="b02e822eda299f468ca67a07a59db20500000000"/>
-		<Metadata name="Report.Продажи.Template.ОсновнаяСхемаКомпоновкиДанных" id="bc2abbbc-6933-439f-b15e-a31f331ece1d" configVersion="127bb69d9824e54d9fd93537932cc06c00000000"/>
-		<Metadata name="Report.Продажи.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="bc2abbbc-6933-439f-b15e-a31f331ece1d.0" configVersion="a5ec1edb29eb00419ec00b9e8f48a53b00000000"/>
+		<Metadata name="Report.Продажи.Template.ОсновнаяСхемаКомпоновкиДанных" id="bc2abbbc-6933-439f-b15e-a31f331ece1d" configVersion="5ef2ac806108fb4884658f29a99fad6900000000"/>
+		<Metadata name="Report.Продажи.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="bc2abbbc-6933-439f-b15e-a31f331ece1d.0" configVersion="611e718b7f950143ad9c341918c39b7100000000"/>
 		<Metadata name="Report.ТоварыНаСкладах" id="8fc5f5f6-6d17-4db3-9e2b-edf6a89499ee" configVersion="5e9a455ccb346748bb855c24dd48882800000000"/>
-		<Metadata name="Report.ТоварыНаСкладах.Template.ОсновнаяСхемаКомпоновкиДанных" id="7b996913-1105-49d5-a3d9-b7439ff7bade" configVersion="bd379004c72dea44b875f9f05528dab700000000"/>
-		<Metadata name="Report.ТоварыНаСкладах.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="7b996913-1105-49d5-a3d9-b7439ff7bade.0" configVersion="5bb2ed1737b7ee4b9908169583b28e2900000000"/>
+		<Metadata name="Report.ТоварыНаСкладах.Template.ОсновнаяСхемаКомпоновкиДанных" id="7b996913-1105-49d5-a3d9-b7439ff7bade" configVersion="610c928e1c3dd44aadbb3e3451263a2900000000"/>
+		<Metadata name="Report.ТоварыНаСкладах.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="7b996913-1105-49d5-a3d9-b7439ff7bade.0" configVersion="d6586ea28d7d4f42aa6e2bf50412dc2500000000"/>
 		<Metadata name="Subsystem.Закупки" id="420f89e3-ddb5-4f9d-aa3e-fbf32cbb04aa" configVersion="07be2a38c65a1540bdb2c0858d30630f00000000"/>
 		<Metadata name="Subsystem.Закупки.Subsystem.Документы" id="8cdd48f8-3e73-40f8-b05f-9ab227226984" configVersion="8f1fde96cf5c6041acccd9644e6762af00000000"/>
 		<Metadata name="Subsystem.Закупки.Subsystem.Справочники" id="dbe4bf7e-16b2-4b3e-ad79-a5c25ff6727b" configVersion="f9ac2be447231643bfa9b3d771b4d0a200000000"/>
