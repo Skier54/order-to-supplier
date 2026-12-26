@@ -17,6 +17,7 @@
 			<Picture/>
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.Продажи</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ВсеПродажи</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

@@ -22,6 +22,9 @@
 				<xr:Item xsi:type="xr:MDObjectRef">ChartOfCharacteristicTypes.ВидыСубконтоХозрасчетные</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">ChartOfAccounts.Хозрасчетный</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccountingRegister.Хозрасчетный</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ИсторияИзмененияЦенНоменклатуры</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ЦеныНаДату</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.БудущиеЦеныНаДату</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

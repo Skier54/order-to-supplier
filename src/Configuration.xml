@@ -295,6 +295,10 @@
 			<Report>ОСВ1</Report>
 			<Report>ТоварыНаСкладах</Report>
 			<Report>Продажи</Report>
+			<Report>ИсторияИзмененияЦенНоменклатуры</Report>
+			<Report>ЦеныНаДату</Report>
+			<Report>БудущиеЦеныНаДату</Report>
+			<Report>ВсеПродажи</Report>
 			<InformationRegister>Штрихкоды</InformationRegister>
 			<InformationRegister>УчетнаяПолитика</InformationRegister>
 			<InformationRegister>СведенияОСотрудниках</InformationRegister>
