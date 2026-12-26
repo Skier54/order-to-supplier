@@ -283,8 +283,8 @@
 		<Metadata name="Report.БудущиеЦеныНаДату.Template.ОсновнаяСхемаКомпоновкиДанных" id="041e04e0-045e-4189-8f25-467e2ba5853c" configVersion="a29f787eba6cb546b25a10920227501300000000"/>
 		<Metadata name="Report.БудущиеЦеныНаДату.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="041e04e0-045e-4189-8f25-467e2ba5853c.0" configVersion="8bdaa3a9cdf738408069c6ab00fa74ee00000000"/>
 		<Metadata name="Report.ВсеПродажи" id="ba310e57-9969-402f-9922-e5100b32c5df" configVersion="d33b516c5e51c942864bc1f5b1c657a000000000"/>
-		<Metadata name="Report.ВсеПродажи.Template.ОсновнаяСхемаКомпоновкиДанных" id="68e77660-bc43-44d6-9176-646efc4eabba" configVersion="0c1d5cd29993094b95577775e3ef2bb000000000"/>
-		<Metadata name="Report.ВсеПродажи.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="68e77660-bc43-44d6-9176-646efc4eabba.0" configVersion="06dca75f4a910a4c9b5608ed1b23edc300000000"/>
+		<Metadata name="Report.ВсеПродажи.Template.ОсновнаяСхемаКомпоновкиДанных" id="68e77660-bc43-44d6-9176-646efc4eabba" configVersion="9d04b9fe7b04c242ad3dac6de488cfba00000000"/>
+		<Metadata name="Report.ВсеПродажи.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="68e77660-bc43-44d6-9176-646efc4eabba.0" configVersion="cd2d1f479a31914e9a4cee870256231700000000"/>
 		<Metadata name="Report.ИсторияИзмененияЦенНоменклатуры" id="4d18be69-e5a3-460b-8722-3ef48993d172" configVersion="ab399b530c28664f9eea2d7fc65cb10c00000000"/>
 		<Metadata name="Report.ИсторияИзмененияЦенНоменклатуры.Template.ОсновнаяСхемаКомпоновкиДанных" id="3e41dc5a-8d1c-4081-804c-1f83d6763a17" configVersion="fc7787009f25d6488e63adec3f28076f00000000"/>
 		<Metadata name="Report.ИсторияИзмененияЦенНоменклатуры.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="3e41dc5a-8d1c-4081-804c-1f83d6763a17.0" configVersion="e1c0e656783a344bb52d898ca86bfe3e00000000"/>
@@ -295,11 +295,11 @@
 		<Metadata name="Report.ОСВ1.Template.ОсновнаяСхемаКомпоновкиДанных" id="cdcb7e71-51aa-4727-86c3-8dc378927e9c" configVersion="5aea9369bcda9f40afd065ecba3fbfdb00000000"/>
 		<Metadata name="Report.ОСВ1.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="cdcb7e71-51aa-4727-86c3-8dc378927e9c.0" configVersion="60c465fb40cce24d90a00e5349854fb400000000"/>
 		<Metadata name="Report.Продажи" id="de6eee16-66fc-43af-aaf7-e8e2e53c33b2" configVersion="b02e822eda299f468ca67a07a59db20500000000"/>
-		<Metadata name="Report.Продажи.Template.ОсновнаяСхемаКомпоновкиДанных" id="bc2abbbc-6933-439f-b15e-a31f331ece1d" configVersion="5ef2ac806108fb4884658f29a99fad6900000000"/>
-		<Metadata name="Report.Продажи.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="bc2abbbc-6933-439f-b15e-a31f331ece1d.0" configVersion="611e718b7f950143ad9c341918c39b7100000000"/>
+		<Metadata name="Report.Продажи.Template.ОсновнаяСхемаКомпоновкиДанных" id="bc2abbbc-6933-439f-b15e-a31f331ece1d" configVersion="0a94f66d1a8df244a8521cbcbcd0b4cb00000000"/>
+		<Metadata name="Report.Продажи.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="bc2abbbc-6933-439f-b15e-a31f331ece1d.0" configVersion="8dc55379d5e96d43b765e7d8cf9916ae00000000"/>
 		<Metadata name="Report.ТоварыНаСкладах" id="8fc5f5f6-6d17-4db3-9e2b-edf6a89499ee" configVersion="5e9a455ccb346748bb855c24dd48882800000000"/>
-		<Metadata name="Report.ТоварыНаСкладах.Template.ОсновнаяСхемаКомпоновкиДанных" id="7b996913-1105-49d5-a3d9-b7439ff7bade" configVersion="67db3e0f463f2b4d8b297bdfe4b0006700000000"/>
-		<Metadata name="Report.ТоварыНаСкладах.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="7b996913-1105-49d5-a3d9-b7439ff7bade.0" configVersion="30b9ea757f0e6a4d8bfedf0f0915ba2500000000"/>
+		<Metadata name="Report.ТоварыНаСкладах.Template.ОсновнаяСхемаКомпоновкиДанных" id="7b996913-1105-49d5-a3d9-b7439ff7bade" configVersion="88e8939b888b714e9d3efb1ec918fb2700000000"/>
+		<Metadata name="Report.ТоварыНаСкладах.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="7b996913-1105-49d5-a3d9-b7439ff7bade.0" configVersion="fbf807f6b866d2418aa705ce446c5b8900000000"/>
 		<Metadata name="Report.ЦеныНаДату" id="e77f1aa6-0b5c-4ab0-b658-82e90ba999c7" configVersion="ff048d44c909a9428ab0b0ed1f874e1000000000"/>
 		<Metadata name="Report.ЦеныНаДату.Template.ОсновнаяСхемаКомпоновкиДанных" id="624ed2df-0a99-43f8-9e30-964402ee8152" configVersion="db779d02867b1749a7fd5876c8c2ac6e00000000"/>
 		<Metadata name="Report.ЦеныНаДату.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="624ed2df-0a99-43f8-9e30-964402ee8152.0" configVersion="cbd93d720b2ede48bd3cdaaaf230d7bc00000000"/>
